@@ -1,4 +1,4 @@
-# Employee Analytics & Data Engineering Pipeline (Week 1)
+# EDA
 
 A modular Python pipeline that processes employee and department datasets, integrates external API records, generates statistical insights, and outputs visual reports.
 
